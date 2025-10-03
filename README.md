@@ -11,4 +11,59 @@
 ---
 
 > **Abstract:** Recent advancements in image motion deblurring, driven by CNNs and transformers, have made significant progress. Large-scale pre-trained diffusion models, which are rich in true-world modeling, have shown great promise for high-quality image restoration tasks such as deblurring, demonstrating stronger generative capabilities than CNN and transformer-based methods. However, challenges such as unbearable inference time and compromised fidelity still limit the full potential of the diffusion models. To address this, we introduce FideDiff, a novel single-step diffusion model designed for high-fidelity deblurring. We reformulate motion deblurring as a diffusion-like process where each timestep represents a progressively blurred image, and we train a consistency model that aligns all timesteps to the same clean image. By reconstructing training data with matched blur trajectories, the model learns temporal consistency, enabling accurate one-step deblurring. We further enhance model performance by integrating Kernel ControlNet for blur kernel estimation and introducing adaptive timestep prediction. Our model achieves superior performance on full-reference metrics, surpassing previous diffusion-based methods and matching the performance of other state-of-the-art models. FideDiff offers a new direction for applying pre-trained diffusion models to high-fidelity image restoration tasks, establishing a robust baseline for further advancing diffusion models in real-world industrial applications.
+
+<div align=center>
+    <img src="assets/cmp1.jpg" alt="cmp1" style="width: 100%;">
+</div>
+
 ---
+## 💡 Methodology
+In this work, we build a strong foundation model and augment it with a Kernel ControlNet for detail restoration, and reformulate the forward/backward processes. A consistency-training strategy based on matched blur trajectories further enables one-step sampling, as illustrated below:
+<div align=center>
+    <img src="assets/ddpm.jpg" alt="ddpm" style="width: 50%;">
+</div>
+The whole pipeline:
+<div align=center>
+    <img src="assets/pipeline.jpg" alt="pipeline" style="width: 90%;">
+</div>
+
+
+
+## <a name="results"></a>🔎 Results
+<details open>
+<summary>Quantitative Results on Full-Reference Metrics. </summary>
+
+<p align=left>
+  <img src="assets/results.jpg" alt="pipeline" style="width: 100%;">
+</p>
+</details>
+
+
+<details open>
+<summary>Visual Results on GoPro and RealBlur. For more visualizations, please refer to <a href="https://github.com/xyLiu339/FideDiff/releases">supplementary material</a>. </summary>
+
+
+<div align=center>
+    <img src="assets/visual.jpg" alt="grid" style="width: 100%;">
+</div>
+
+
+
+## <a name="citation"></a>📎 Citation
+```
+@article{liu2025fidediffefficientdiffusionmodel,
+        title={FideDiff: Efficient Diffusion Model for High-Fidelity Image Motion Deblurring}, 
+        author={Liu, Xiaoyang and Zhou, Zhengyan and Xu, Zihang and Cao, Jiezhang and Chen, Zheng and Zhang, Yulun},
+        journal={arXiv preprint arXiv:2510.01641},
+        year={2025}
+}
+```
+
+
+## 🔗 Contents
+
+- [ ] Datasets
+- [ ] Models
+- [ ] Training
+- [ ] Testing
+- [x] [Citation](#citation)
