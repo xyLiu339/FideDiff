@@ -1,12 +1,21 @@
 # FideDiff: Efficient Diffusion Model for High-Fidelity Image Motion Deblurring
 
-[Xiaoyang Liu](https://xyliu339.github.io/), [Zhengyan Zhou](https://github.com/zillal1), [Zihang Xu](https://github.com/faithxuz), [Jiezhang Cao](https://www.jiezhangcao.com/), [Zheng Chen](https://zhengchen1999.github.io/) and [Yulun Zhang](http://yulunzhang.com/), "FideDiff: Efficient Diffusion Model for High-Fidelity Image Motion Deblurring", arxiv, 2025.
+[Xiaoyang Liu](https://xyliu339.github.io/), [Zhengyan Zhou](https://github.com/zillal1), [Zihang Xu](https://github.com/faithxuz), [Jiezhang Cao](https://www.jiezhangcao.com/), [Zheng Chen](https://zhengchen1999.github.io/) and [Yulun Zhang](http://yulunzhang.com/), "FideDiff: Efficient Diffusion Model for High-Fidelity Image Motion Deblurring", ICLR, 2026.
 
 [![releases](https://img.shields.io/github/downloads/xyLiu339/FideDiff/total)](https://github.com/xyLiu339/FideDiff/releases) 
 [![visitors](https://visitor-badge.laobi.icu/badge?page_id=xyLiu339.FideDiff)](https://github.com/xyLiu339/FideDiff) 
 [![GitHub Stars](https://img.shields.io/github/stars/xyLiu339/FideDiff)](https://github.com/xyLiu339/FideDiff) 
 
-[[arXiv](https://arxiv.org/abs/2510.01641)] [[supplementary material](https://github.com/xyLiu339/FideDiff/releases)]
+[[arXiv](https://arxiv.org/abs/2510.01641)] [[supplementary material](https://github.com/xyLiu339/FideDiff/releases)] [[visual results](https://drive.google.com/drive/folders/1g4MTOcWcD3O4TG8Ro_5tqFlc2Vv0fHZ_?usp=sharing)]
+
+
+
+## 🔥🔥🔥 News
+
+- 📂 **2026-06-02:** We have released the visual results on GoPro, HIDE, RealBlur_J, and RealBlur_R.
+- 🔥 **2026-01-26:** FideDiff is accepted to ICLR 2026.
+- 🎉 **2025-10-03:** This repository is created.
+
 
 ---
 
@@ -27,6 +36,9 @@ The whole pipeline:
     <img src="assets/pipeline.jpg" alt="pipeline" style="width: 90%;">
 </div>
 
+## 📂 Visual Results
+
+We release the visual results of FideDiff on [Google Drive](https://drive.google.com/drive/folders/1g4MTOcWcD3O4TG8Ro_5tqFlc2Vv0fHZ_?usp=sharing). These results are fully consistent with the quantitative results reported in our paper. You are welcome to re-evaluate the restored images according to your own needs and IQA calculation protocols, and we also encourage comparisons with our method.
 
 
 ## <a name="results"></a>🔎 Results
