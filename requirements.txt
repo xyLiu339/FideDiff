@@ -1,0 +1,29 @@
+# Use Python 3.10 and a CUDA-enabled build of PyTorch for inference.
+torch==2.2.2
+torchvision==0.17.2
+
+# Diffusion inference
+accelerate==0.34.2
+diffusers==0.30.0
+huggingface-hub==0.34.0
+safetensors==0.5.0
+transformers==4.37.2
+
+# Image processing and evaluation
+einops==0.8.0
+imageio==2.36.1
+lmdb==1.6.2
+matplotlib==3.9.2
+natsort==8.4.0
+numpy==1.26.0
+# Match the OpenCV builds required by PyIQA and facexlib.
+opencv-python==4.10.0.84
+opencv-python-headless==4.10.0.84
+Pillow>=10,<12
+PyYAML>=6,<7
+pyiqa==0.1.12
+# The RealBlur evaluator uses the legacy multichannel SSIM API.
+scikit-image==0.19.3
+scipy==1.15.2
+timm==0.9.6
+tqdm==4.67.1
