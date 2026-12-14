@@ -39,6 +39,8 @@ bash iqa.sh
 
 Use the scripts in `psnr_ssim/` for the paper's PSNR and SSIM. They follow the evaluation protocol of prior work. The PSNR and SSIM printed by `iqa.sh` use a different protocol and are excluded from the paper's results.
 
+❗❗ Reference evaluation logs are available in [`reproduction_ref/`](reproduction_ref/) for comparison with your own results.
+
 ## 💡 Methodology
 
 In this work, we build a strong foundation model and augment it with a Kernel ControlNet for detail restoration, and reformulate the forward/backward processes. A consistency-training strategy based on matched blur trajectories further enables one-step sampling, as illustrated below:
